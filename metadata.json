@@ -1,0 +1,6 @@
+{
+  "name": "Varta",
+  "description": "An intelligent bilingual conversational AI and step-by-step problem solver with voice, vision, and live web answers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
